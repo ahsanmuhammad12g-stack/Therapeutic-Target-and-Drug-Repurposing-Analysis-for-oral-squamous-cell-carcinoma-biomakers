@@ -1,0 +1,21 @@
+PROJECT 3 — CORRECTED GENE–DRUG ANALYSIS
+======================================================================
+
+Drug associations were assigned only when a ChEMBL target could reasonably represent the specific protein encoded by the Project 2 gene.
+
+Generic collagen and laminin protein-complex records were excluded from direct gene-level drug attribution.
+
+ChEMBL mechanism evidence does not by itself establish regulatory approval, clinical efficacy, or OSCC therapeutic effectiveness.
+
+Target summary:
+----------------------------------------------------------------------
+1. MMP1 | ChEMBL=CHEMBL332 | drugs=5 | CHEMBL_MECHANISM_EVIDENCE
+2. LOXL2 | ChEMBL=CHEMBL3714029 | drugs=2 | CHEMBL_MECHANISM_EVIDENCE
+3. PLAU | ChEMBL=CHEMBL3286 | drugs=1 | CHEMBL_MECHANISM_EVIDENCE
+4. SERPINE1 | ChEMBL=CHEMBL2155 | drugs=0 | NO_CHEMBL_MECHANISM_IDENTIFIED
+5. INHBA | ChEMBL=CHEMBL3588734 | drugs=0 | NO_CHEMBL_MECHANISM_IDENTIFIED
+6. LAMC2 | ChEMBL=nan | drugs=0 | NO_GENE_SPECIFIC_DRUG_EVIDENCE
+7. COL11A1 | ChEMBL=nan | drugs=0 | NO_GENE_SPECIFIC_DRUG_EVIDENCE
+8. COL4A1 | ChEMBL=nan | drugs=0 | NO_GENE_SPECIFIC_DRUG_EVIDENCE
+9. PLAUR | ChEMBL=CHEMBL4883 | drugs=0 | NO_CHEMBL_MECHANISM_IDENTIFIED
+10. COL4A2 | ChEMBL=nan | drugs=0 | NO_GENE_SPECIFIC_DRUG_EVIDENCE

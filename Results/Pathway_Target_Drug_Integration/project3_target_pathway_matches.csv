@@ -1,0 +1,299 @@
+gene_symbol,target_pathway_source,target_pathway_id,target_pathway_name,project2_pathway_source,project2_pathway_id,project2_pathway_name,project2_p_value,project2_intersection_size,project2_term_size,match_method
+COL11A1,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-1474290,Collagen formation,REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227437e-06,5,89,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.961885202778825e-05,5,140,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0098644,complex of collagen trimers,GO:CC,GO:0098644,complex of collagen trimers,2.954973194663675e-05,3,30,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.053327554832279e-05,4,59,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-1442490,Collagen degradation,REAC,REAC:R-HSA-1442490,Collagen degradation,5.646306860932944e-05,4,64,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0030198,extracellular matrix organization,GO:BP,GO:0030198,extracellular matrix organization,0.0001795478296675,5,307,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0043062,extracellular structure organization,GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778,5,308,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0045229,external encapsulating structure organization,GO:BP,GO:0045229,external encapsulating structure organization,0.000185437969066,5,309,SOURCE_AND_TERM_ID
+COL11A1,GO:MF,GO:0005201,extracellular matrix structural constituent,GO:MF,GO:0005201,extracellular matrix structural constituent,0.0001921867826318,4,169,SOURCE_AND_TERM_ID
+COL11A1,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,0.0002305340802984,3,44,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0005581,collagen trimer,GO:CC,GO:0005581,collagen trimer,0.0009304555091026,3,93,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0005788,endoplasmic reticulum lumen,GO:CC,GO:0005788,endoplasmic reticulum lumen,0.0009495482782087,4,322,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0035987,endodermal cell differentiation,GO:BP,GO:0035987,endodermal cell differentiation,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,0.0018707132270784,3,44,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0001706,endoderm formation,GO:BP,GO:0001706,endoderm formation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+COL11A1,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,0.0066928830185599,3,67,SOURCE_AND_TERM_ID
+COL11A1,KEGG,KEGG:04974,Protein digestion and absorption,KEGG,KEGG:04974,Protein digestion and absorption,0.0072896533485539,3,103,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+COL11A1,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0007492,endoderm development,GO:BP,GO:0007492,endoderm development,0.0097515549854768,3,88,SOURCE_AND_TERM_ID
+COL11A1,GO:BP,GO:0001704,formation of primary germ layer,GO:BP,GO:0001704,formation of primary germ layer,0.0300329571327083,3,128,SOURCE_AND_TERM_ID
+COL11A1,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.0318119014831001,4,302,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-1474290,Collagen formation,REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227437e-06,5,89,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0140139,solid phase of basement membrane,GO:CC,GO:0140139,solid phase of basement membrane,4.964496191918336e-06,3,17,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005604,basement membrane,GO:CC,GO:0005604,basement membrane,7.859795857406612e-06,4,97,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.961885202778825e-05,5,140,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0098644,complex of collagen trimers,GO:CC,GO:0098644,complex of collagen trimers,2.954973194663675e-05,3,30,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.053327554832279e-05,4,59,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-1442490,Collagen degradation,REAC,REAC:R-HSA-1442490,Collagen degradation,5.646306860932944e-05,4,64,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,6.51612480121101e-05,3,15,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.0001166940821243,3,18,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0030198,extracellular matrix organization,GO:BP,GO:0030198,extracellular matrix organization,0.0001795478296675,5,307,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0043062,extracellular structure organization,GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778,5,308,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0045229,external encapsulating structure organization,GO:BP,GO:0045229,external encapsulating structure organization,0.000185437969066,5,309,SOURCE_AND_TERM_ID
+COL4A1,GO:MF,GO:0005201,extracellular matrix structural constituent,GO:MF,GO:0005201,extracellular matrix structural constituent,0.0001921867826318,4,169,SOURCE_AND_TERM_ID
+COL4A1,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,0.0002305340802984,3,44,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0140154,chicken-wire-like collagen network,GO:CC,GO:0140154,chicken-wire-like collagen network,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005587,collagen type IV trimer,GO:CC,GO:0005587,collagen type IV trimer,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0098642,network-forming collagen trimer,GO:CC,GO:0098642,network-forming collagen trimer,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0098645,complex of network-forming collagens,GO:CC,GO:0098645,complex of network-forming collagens,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0140143,collagenous component of basement membrane,GO:CC,GO:0140143,collagenous component of basement membrane,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-3000157,Laminin interactions,REAC,REAC:R-HSA-3000157,Laminin interactions,0.0005773067814969,3,30,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005581,collagen trimer,GO:CC,GO:0005581,collagen trimer,0.0009304555091026,3,93,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0005788,endoplasmic reticulum lumen,GO:CC,GO:0005788,endoplasmic reticulum lumen,0.0009495482782087,4,322,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,0.0018707132270784,3,44,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:04512,ECM-receptor interaction,KEGG,KEGG:04512,ECM-receptor interaction,0.0047151735953504,3,89,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:05222,Small cell lung cancer,KEGG,KEGG:05222,Small cell lung cancer,0.005376702342681,3,93,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,0.0066928830185599,3,67,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,0.0068763174992982,3,101,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:05146,Amoebiasis,KEGG,KEGG:05146,Amoebiasis,0.0070810112014079,3,102,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:04974,Protein digestion and absorption,KEGG,KEGG:04974,Protein digestion and absorption,0.0072896533485539,3,103,SOURCE_AND_TERM_ID
+COL4A1,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+COL4A1,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-3000178,ECM proteoglycans,REAC,REAC:R-HSA-3000178,ECM proteoglycans,0.0097797016029712,3,76,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:04926,Relaxin signaling pathway,KEGG,KEGG:04926,Relaxin signaling pathway,0.0145410006462589,3,130,SOURCE_AND_TERM_ID
+COL4A1,WP,WP:WP4658,Small cell lung cancer,WP,WP:WP4658,Small cell lung cancer,0.0183516429497952,3,95,SOURCE_AND_TERM_ID
+COL4A1,KEGG,KEGG:04518,Integrin signaling,KEGG,KEGG:04518,Integrin signaling,0.0239596102545737,3,154,SOURCE_AND_TERM_ID
+COL4A1,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.0318119014831001,4,302,SOURCE_AND_TERM_ID
+COL4A1,REAC,REAC:R-HSA-3000480,Scavenging by Class A Receptors,REAC,REAC:R-HSA-3000480,Scavenging by Class A Receptors,0.0337533509651173,2,19,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-1474290,Collagen formation,REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227437e-06,5,89,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0140139,solid phase of basement membrane,GO:CC,GO:0140139,solid phase of basement membrane,4.964496191918336e-06,3,17,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005604,basement membrane,GO:CC,GO:0005604,basement membrane,7.859795857406612e-06,4,97,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.961885202778825e-05,5,140,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0098644,complex of collagen trimers,GO:CC,GO:0098644,complex of collagen trimers,2.954973194663675e-05,3,30,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.053327554832279e-05,4,59,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-1442490,Collagen degradation,REAC,REAC:R-HSA-1442490,Collagen degradation,5.646306860932944e-05,4,64,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,6.51612480121101e-05,3,15,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.0001166940821243,3,18,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0030198,extracellular matrix organization,GO:BP,GO:0030198,extracellular matrix organization,0.0001795478296675,5,307,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0043062,extracellular structure organization,GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778,5,308,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0045229,external encapsulating structure organization,GO:BP,GO:0045229,external encapsulating structure organization,0.000185437969066,5,309,SOURCE_AND_TERM_ID
+COL4A2,GO:MF,GO:0005201,extracellular matrix structural constituent,GO:MF,GO:0005201,extracellular matrix structural constituent,0.0001921867826318,4,169,SOURCE_AND_TERM_ID
+COL4A2,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,0.0002305340802984,3,44,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0140154,chicken-wire-like collagen network,GO:CC,GO:0140154,chicken-wire-like collagen network,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005587,collagen type IV trimer,GO:CC,GO:0005587,collagen type IV trimer,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0098642,network-forming collagen trimer,GO:CC,GO:0098642,network-forming collagen trimer,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0098645,complex of network-forming collagens,GO:CC,GO:0098645,complex of network-forming collagens,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0140143,collagenous component of basement membrane,GO:CC,GO:0140143,collagenous component of basement membrane,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-3000157,Laminin interactions,REAC,REAC:R-HSA-3000157,Laminin interactions,0.0005773067814969,3,30,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005581,collagen trimer,GO:CC,GO:0005581,collagen trimer,0.0009304555091026,3,93,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0005788,endoplasmic reticulum lumen,GO:CC,GO:0005788,endoplasmic reticulum lumen,0.0009495482782087,4,322,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0035987,endodermal cell differentiation,GO:BP,GO:0035987,endodermal cell differentiation,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,REAC,REAC:R-HSA-8948216,Collagen chain trimerization,0.0018707132270784,3,44,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0001706,endoderm formation,GO:BP,GO:0001706,endoderm formation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:04512,ECM-receptor interaction,KEGG,KEGG:04512,ECM-receptor interaction,0.0047151735953504,3,89,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:05222,Small cell lung cancer,KEGG,KEGG:05222,Small cell lung cancer,0.005376702342681,3,93,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,0.0066928830185599,3,67,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,0.0068763174992982,3,101,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:05146,Amoebiasis,KEGG,KEGG:05146,Amoebiasis,0.0070810112014079,3,102,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:04974,Protein digestion and absorption,KEGG,KEGG:04974,Protein digestion and absorption,0.0072896533485539,3,103,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+COL4A2,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0007492,endoderm development,GO:BP,GO:0007492,endoderm development,0.0097515549854768,3,88,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-3000178,ECM proteoglycans,REAC,REAC:R-HSA-3000178,ECM proteoglycans,0.0097797016029712,3,76,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:04926,Relaxin signaling pathway,KEGG,KEGG:04926,Relaxin signaling pathway,0.0145410006462589,3,130,SOURCE_AND_TERM_ID
+COL4A2,WP,WP:WP4658,Small cell lung cancer,WP,WP:WP4658,Small cell lung cancer,0.0183516429497952,3,95,SOURCE_AND_TERM_ID
+COL4A2,KEGG,KEGG:04518,Integrin signaling,KEGG,KEGG:04518,Integrin signaling,0.0239596102545737,3,154,SOURCE_AND_TERM_ID
+COL4A2,GO:BP,GO:0001704,formation of primary germ layer,GO:BP,GO:0001704,formation of primary germ layer,0.0300329571327083,3,128,SOURCE_AND_TERM_ID
+COL4A2,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.0318119014831001,4,302,SOURCE_AND_TERM_ID
+COL4A2,REAC,REAC:R-HSA-3000480,Scavenging by Class A Receptors,REAC,REAC:R-HSA-3000480,Scavenging by Class A Receptors,0.0337533509651173,2,19,SOURCE_AND_TERM_ID
+INHBA,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+INHBA,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0035987,endodermal cell differentiation,GO:BP,GO:0035987,endodermal cell differentiation,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0001706,endoderm formation,GO:BP,GO:0001706,endoderm formation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0007492,endoderm development,GO:BP,GO:0007492,endoderm development,0.0097515549854768,3,88,SOURCE_AND_TERM_ID
+INHBA,WP,WP:WP615,Senescence and autophagy in cancer,WP,WP:WP615,Senescence and autophagy in cancer,0.0247072387474003,3,105,SOURCE_AND_TERM_ID
+INHBA,GO:BP,GO:0001704,formation of primary germ layer,GO:BP,GO:0001704,formation of primary germ layer,0.0300329571327083,3,128,SOURCE_AND_TERM_ID
+INHBA,GO:CC,GO:0048180,activin complex,GO:CC,GO:0048180,activin complex,0.0499297987030866,1,1,SOURCE_AND_TERM_ID
+INHBA,GO:CC,GO:0043509,activin A complex,GO:CC,GO:0043509,activin A complex,0.0499297987030866,1,1,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-1474290,Collagen formation,REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227437e-06,5,89,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0140139,solid phase of basement membrane,GO:CC,GO:0140139,solid phase of basement membrane,4.964496191918336e-06,3,17,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0005604,basement membrane,GO:CC,GO:0005604,basement membrane,7.859795857406612e-06,4,97,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.961885202778825e-05,5,140,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.053327554832279e-05,4,59,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,REAC,REAC:R-HSA-2214320,Anchoring fibril formation,6.51612480121101e-05,3,15,SOURCE_AND_TERM_ID
+LAMC2,GO:MF,GO:0005201,extracellular matrix structural constituent,GO:MF,GO:0005201,extracellular matrix structural constituent,0.0001921867826318,4,169,SOURCE_AND_TERM_ID
+LAMC2,REAC,REAC:R-HSA-3000157,Laminin interactions,REAC,REAC:R-HSA-3000157,Laminin interactions,0.0005773067814969,3,30,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+LAMC2,KEGG,KEGG:04512,ECM-receptor interaction,KEGG,KEGG:04512,ECM-receptor interaction,0.0047151735953504,3,89,SOURCE_AND_TERM_ID
+LAMC2,KEGG,KEGG:05222,Small cell lung cancer,KEGG,KEGG:05222,Small cell lung cancer,0.005376702342681,3,93,SOURCE_AND_TERM_ID
+LAMC2,KEGG,KEGG:05146,Amoebiasis,KEGG,KEGG:05146,Amoebiasis,0.0070810112014079,3,102,SOURCE_AND_TERM_ID
+LAMC2,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+LAMC2,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+LAMC2,WP,WP:WP4658,Small cell lung cancer,WP,WP:WP4658,Small cell lung cancer,0.0183516429497952,3,95,SOURCE_AND_TERM_ID
+LAMC2,KEGG,KEGG:04518,Integrin signaling,KEGG,KEGG:04518,Integrin signaling,0.0239596102545737,3,154,SOURCE_AND_TERM_ID
+LAMC2,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.0318119014831001,4,302,SOURCE_AND_TERM_ID
+LOXL2,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+LOXL2,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+LOXL2,REAC,REAC:R-HSA-1474290,Collagen formation,REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227437e-06,5,89,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0005604,basement membrane,GO:CC,GO:0005604,basement membrane,7.859795857406612e-06,4,97,SOURCE_AND_TERM_ID
+LOXL2,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.0001166940821243,3,18,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0030198,extracellular matrix organization,GO:BP,GO:0030198,extracellular matrix organization,0.0001795478296675,5,307,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0043062,extracellular structure organization,GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778,5,308,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0045229,external encapsulating structure organization,GO:BP,GO:0045229,external encapsulating structure organization,0.000185437969066,5,309,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+LOXL2,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+LOXL2,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+MMP1,GO:CC,GO:0031012,extracellular matrix,GO:CC,GO:0031012,extracellular matrix,2.709362457809144e-07,6,339,SOURCE_AND_TERM_ID
+MMP1,GO:CC,GO:0030312,external encapsulating structure,GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340,SOURCE_AND_TERM_ID
+MMP1,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+MMP1,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+MMP1,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.961885202778825e-05,5,140,SOURCE_AND_TERM_ID
+MMP1,REAC,REAC:R-HSA-1442490,Collagen degradation,REAC,REAC:R-HSA-1442490,Collagen degradation,5.646306860932944e-05,4,64,SOURCE_AND_TERM_ID
+MMP1,GO:BP,GO:0030198,extracellular matrix organization,GO:BP,GO:0030198,extracellular matrix organization,0.0001795478296675,5,307,SOURCE_AND_TERM_ID
+MMP1,GO:BP,GO:0043062,extracellular structure organization,GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778,5,308,SOURCE_AND_TERM_ID
+MMP1,GO:BP,GO:0045229,external encapsulating structure organization,GO:BP,GO:0045229,external encapsulating structure organization,0.000185437969066,5,309,SOURCE_AND_TERM_ID
+MMP1,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+MMP1,KEGG,KEGG:04926,Relaxin signaling pathway,KEGG,KEGG:04926,Relaxin signaling pathway,0.0145410006462589,3,130,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+PLAU,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,4.09974524079087e-05,3,13,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0010755,regulation of plasminogen activation,GO:BP,GO:0010755,regulation of plasminogen activation,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0051917,regulation of fibrinolysis,GO:BP,GO:0051917,regulation of fibrinolysis,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0031639,plasminogen activation,GO:BP,GO:0031639,plasminogen activation,0.0002346649271301,3,26,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0042730,fibrinolysis,GO:BP,GO:0042730,fibrinolysis,0.0002639319133408,3,27,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0097180,serine protease inhibitor complex,GO:CC,GO:0097180,serine protease inhibitor complex,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0097179,protease inhibitor complex,GO:CC,GO:0097179,protease inhibitor complex,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0038195,urokinase plasminogen activator signaling pathway,GO:BP,GO:0038195,urokinase plasminogen activator signaling pathway,0.0007136673933236,2,3,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:1904090,peptidase inhibitor complex,GO:CC,GO:1904090,peptidase inhibitor complex,0.0011131962329456,2,11,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0031638,zymogen activation,GO:BP,GO:0031638,zymogen activation,0.0012746460597053,3,45,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:2000097,regulation of smooth muscle cell-matrix adhesion,GO:BP,GO:2000097,regulation of smooth muscle cell-matrix adhesion,0.0014269717688903,2,4,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0030195,negative regulation of blood coagulation,GO:BP,GO:0030195,negative regulation of blood coagulation,0.0017584054946166,3,50,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:1900047,negative regulation of hemostasis,GO:BP,GO:1900047,negative regulation of hemostasis,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0050819,negative regulation of coagulation,GO:BP,GO:0050819,negative regulation of coagulation,0.0022230500488665,3,54,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0070613,regulation of protein processing,GO:BP,GO:0070613,regulation of protein processing,0.0024831503044167,3,56,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0098637,protein complex involved in cell-matrix adhesion,GO:CC,GO:0098637,protein complex involved in cell-matrix adhesion,0.002748656733128,2,17,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:1903317,regulation of protein maturation,GO:BP,GO:1903317,regulation of protein maturation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:1905370,serine-type endopeptidase complex,GO:CC,GO:1905370,serine-type endopeptidase complex,0.0030914943268774,2,18,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0061302,smooth muscle cell-matrix adhesion,GO:BP,GO:0061302,smooth muscle cell-matrix adhesion,0.0035656150150681,2,6,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:1905286,serine-type peptidase complex,GO:CC,GO:1905286,serine-type peptidase complex,0.0038372621797714,2,20,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+PLAU,WP,WP:WP558,Complement and coagulation cascades,WP,WP:WP558,Complement and coagulation cascades,0.0041816933620752,3,58,SOURCE_AND_TERM_ID
+PLAU,KEGG,KEGG:04610,Complement and coagulation cascades,KEGG,KEGG:04610,Complement and coagulation cascades,0.0042557756967524,3,86,SOURCE_AND_TERM_ID
+PLAU,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,0.0044031053998006,3,59,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0030193,regulation of blood coagulation,GO:BP,GO:0030193,regulation of blood coagulation,0.0044758917453967,3,68,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:1900046,regulation of hemostasis,GO:BP,GO:1900046,regulation of hemostasis,0.0048864129450438,3,70,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0010757,negative regulation of plasminogen activation,GO:BP,GO:0010757,negative regulation of plasminogen activation,0.0049905914130783,2,7,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0061045,negative regulation of wound healing,GO:BP,GO:0061045,negative regulation of wound healing,0.005100710770476,3,71,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0050818,regulation of coagulation,GO:BP,GO:0050818,regulation of coagulation,0.0062659545444883,3,76,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:1903035,negative regulation of response to wounding,GO:BP,GO:1903035,negative regulation of response to wounding,0.0118937394003891,3,94,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0051918,negative regulation of fibrinolysis,GO:BP,GO:0051918,negative regulation of fibrinolysis,0.0156647798686211,2,12,SOURCE_AND_TERM_ID
+PLAU,WP,WP:WP615,Senescence and autophagy in cancer,WP,WP:WP615,Senescence and autophagy in cancer,0.0247072387474003,3,105,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0061041,regulation of wound healing,GO:BP,GO:0061041,regulation of wound healing,0.030740308589626,3,129,SOURCE_AND_TERM_ID
+PLAU,GO:CC,GO:0098636,protein complex involved in cell adhesion,GO:CC,GO:0098636,protein complex involved in cell adhesion,0.0330800816075158,2,58,SOURCE_AND_TERM_ID
+PLAU,WP,WP:WP272,Blood clotting cascade,WP,WP:WP272,Blood clotting cascade,0.0355376923883131,2,22,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:0010955,negative regulation of protein processing,GO:BP,GO:0010955,negative regulation of protein processing,0.040513815836109,2,19,SOURCE_AND_TERM_ID
+PLAU,GO:BP,GO:1903318,negative regulation of protein maturation,GO:BP,GO:1903318,negative regulation of protein maturation,0.0450039013389277,2,20,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+PLAUR,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,4.09974524079087e-05,3,13,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0010755,regulation of plasminogen activation,GO:BP,GO:0010755,regulation of plasminogen activation,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0051917,regulation of fibrinolysis,GO:BP,GO:0051917,regulation of fibrinolysis,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0031639,plasminogen activation,GO:BP,GO:0031639,plasminogen activation,0.0002346649271301,3,26,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0042730,fibrinolysis,GO:BP,GO:0042730,fibrinolysis,0.0002639319133408,3,27,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0038195,urokinase plasminogen activator signaling pathway,GO:BP,GO:0038195,urokinase plasminogen activator signaling pathway,0.0007136673933236,2,3,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:0005788,endoplasmic reticulum lumen,GO:CC,GO:0005788,endoplasmic reticulum lumen,0.0009495482782087,4,322,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0031638,zymogen activation,GO:BP,GO:0031638,zymogen activation,0.0012746460597053,3,45,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0030195,negative regulation of blood coagulation,GO:BP,GO:0030195,negative regulation of blood coagulation,0.0017584054946166,3,50,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:1900047,negative regulation of hemostasis,GO:BP,GO:1900047,negative regulation of hemostasis,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0050819,negative regulation of coagulation,GO:BP,GO:0050819,negative regulation of coagulation,0.0022230500488665,3,54,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0070613,regulation of protein processing,GO:BP,GO:0070613,regulation of protein processing,0.0024831503044167,3,56,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:0098637,protein complex involved in cell-matrix adhesion,GO:CC,GO:0098637,protein complex involved in cell-matrix adhesion,0.002748656733128,2,17,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:1903317,regulation of protein maturation,GO:BP,GO:1903317,regulation of protein maturation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:1905370,serine-type endopeptidase complex,GO:CC,GO:1905370,serine-type endopeptidase complex,0.0030914943268774,2,18,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:1905286,serine-type peptidase complex,GO:CC,GO:1905286,serine-type peptidase complex,0.0038372621797714,2,20,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+PLAUR,WP,WP:WP558,Complement and coagulation cascades,WP,WP:WP558,Complement and coagulation cascades,0.0041816933620752,3,58,SOURCE_AND_TERM_ID
+PLAUR,KEGG,KEGG:04610,Complement and coagulation cascades,KEGG,KEGG:04610,Complement and coagulation cascades,0.0042557756967524,3,86,SOURCE_AND_TERM_ID
+PLAUR,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,0.0044031053998006,3,59,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0030193,regulation of blood coagulation,GO:BP,GO:0030193,regulation of blood coagulation,0.0044758917453967,3,68,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:1900046,regulation of hemostasis,GO:BP,GO:1900046,regulation of hemostasis,0.0048864129450438,3,70,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0061045,negative regulation of wound healing,GO:BP,GO:0061045,negative regulation of wound healing,0.005100710770476,3,71,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0050818,regulation of coagulation,GO:BP,GO:0050818,regulation of coagulation,0.0062659545444883,3,76,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:1903035,negative regulation of response to wounding,GO:BP,GO:1903035,negative regulation of response to wounding,0.0118937394003891,3,94,SOURCE_AND_TERM_ID
+PLAUR,GO:BP,GO:0061041,regulation of wound healing,GO:BP,GO:0061041,regulation of wound healing,0.030740308589626,3,129,SOURCE_AND_TERM_ID
+PLAUR,GO:CC,GO:0098636,protein complex involved in cell adhesion,GO:CC,GO:0098636,protein complex involved in cell adhesion,0.0330800816075158,2,58,SOURCE_AND_TERM_ID
+SERPINE1,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:0005576,extracellular region,GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249,SOURCE_AND_TERM_ID
+SERPINE1,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,4.09974524079087e-05,3,13,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0010755,regulation of plasminogen activation,GO:BP,GO:0010755,regulation of plasminogen activation,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0051917,regulation of fibrinolysis,GO:BP,GO:0051917,regulation of fibrinolysis,6.151242625499443e-05,3,17,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0031639,plasminogen activation,GO:BP,GO:0031639,plasminogen activation,0.0002346649271301,3,26,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0042730,fibrinolysis,GO:BP,GO:0042730,fibrinolysis,0.0002639319133408,3,27,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:0097180,serine protease inhibitor complex,GO:CC,GO:0097180,serine protease inhibitor complex,0.0003039647021035,2,6,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:0097179,protease inhibitor complex,GO:CC,GO:0097179,protease inhibitor complex,0.000567127602142,2,8,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:0005615,extracellular space,GO:CC,GO:0005615,extracellular space,0.0008058202882576,8,3252,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:1904090,peptidase inhibitor complex,GO:CC,GO:1904090,peptidase inhibitor complex,0.0011131962329456,2,11,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0031638,zymogen activation,GO:BP,GO:0031638,zymogen activation,0.0012746460597053,3,45,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:2000097,regulation of smooth muscle cell-matrix adhesion,GO:BP,GO:2000097,regulation of smooth muscle cell-matrix adhesion,0.0014269717688903,2,4,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0030195,negative regulation of blood coagulation,GO:BP,GO:0030195,negative regulation of blood coagulation,0.0017584054946166,3,50,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:1900047,negative regulation of hemostasis,GO:BP,GO:1900047,negative regulation of hemostasis,0.0018678375999262,3,51,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0050819,negative regulation of coagulation,GO:BP,GO:0050819,negative regulation of coagulation,0.0022230500488665,3,54,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0070613,regulation of protein processing,GO:BP,GO:0070613,regulation of protein processing,0.0024831503044167,3,56,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:1903317,regulation of protein maturation,GO:BP,GO:1903317,regulation of protein maturation,0.0030623462139542,3,60,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0061302,smooth muscle cell-matrix adhesion,GO:BP,GO:0061302,smooth muscle cell-matrix adhesion,0.0035656150150681,2,6,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0051241,negative regulation of multicellular organismal process,GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389,6,1091,SOURCE_AND_TERM_ID
+SERPINE1,WP,WP:WP558,Complement and coagulation cascades,WP,WP:WP558,Complement and coagulation cascades,0.0041816933620752,3,58,SOURCE_AND_TERM_ID
+SERPINE1,KEGG,KEGG:04610,Complement and coagulation cascades,KEGG,KEGG:04610,Complement and coagulation cascades,0.0042557756967524,3,86,SOURCE_AND_TERM_ID
+SERPINE1,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,0.0044031053998006,3,59,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0030193,regulation of blood coagulation,GO:BP,GO:0030193,regulation of blood coagulation,0.0044758917453967,3,68,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:1900046,regulation of hemostasis,GO:BP,GO:1900046,regulation of hemostasis,0.0048864129450438,3,70,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0010757,negative regulation of plasminogen activation,GO:BP,GO:0010757,negative regulation of plasminogen activation,0.0049905914130783,2,7,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0072359,circulatory system development,GO:BP,GO:0072359,circulatory system development,0.0050170694552781,6,1135,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0061045,negative regulation of wound healing,GO:BP,GO:0061045,negative regulation of wound healing,0.005100710770476,3,71,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0050818,regulation of coagulation,GO:BP,GO:0050818,regulation of coagulation,0.0062659545444883,3,76,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.0066059619866224,6,1190,SOURCE_AND_TERM_ID
+SERPINE1,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,0.0068763174992982,3,101,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0009888,tissue development,GO:BP,GO:0009888,tissue development,0.0080114606180473,7,2014,SOURCE_AND_TERM_ID
+SERPINE1,GO:CC,GO:0071944,cell periphery,GO:CC,GO:0071944,cell periphery,0.0094728832378909,9,6263,SOURCE_AND_TERM_ID
+SERPINE1,REAC,REAC:R-HSA-3000178,ECM proteoglycans,REAC,REAC:R-HSA-3000178,ECM proteoglycans,0.0097797016029712,3,76,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:1903035,negative regulation of response to wounding,GO:BP,GO:1903035,negative regulation of response to wounding,0.0118937394003891,3,94,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0051918,negative regulation of fibrinolysis,GO:BP,GO:0051918,negative regulation of fibrinolysis,0.0156647798686211,2,12,SOURCE_AND_TERM_ID
+SERPINE1,WP,WP:WP615,Senescence and autophagy in cancer,WP,WP:WP615,Senescence and autophagy in cancer,0.0247072387474003,3,105,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0061041,regulation of wound healing,GO:BP,GO:0061041,regulation of wound healing,0.030740308589626,3,129,SOURCE_AND_TERM_ID
+SERPINE1,WP,WP:WP272,Blood clotting cascade,WP,WP:WP272,Blood clotting cascade,0.0355376923883131,2,22,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:0010955,negative regulation of protein processing,GO:BP,GO:0010955,negative regulation of protein processing,0.040513815836109,2,19,SOURCE_AND_TERM_ID
+SERPINE1,GO:BP,GO:1903318,negative regulation of protein maturation,GO:BP,GO:1903318,negative regulation of protein maturation,0.0450039013389277,2,20,SOURCE_AND_TERM_ID

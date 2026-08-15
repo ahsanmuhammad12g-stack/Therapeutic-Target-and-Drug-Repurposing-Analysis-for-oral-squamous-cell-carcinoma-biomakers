@@ -1,0 +1,39 @@
+======================================================================
+PROJECT 3 — FINAL QUALITY CONTROL SUMMARY
+======================================================================
+
+QC date: 2026-08-13 11:10:06
+
+Priority targets analyzed: 10
+Targets with pathway evidence: 10
+Targets with direct drug evidence: 3
+Targets with pathway + drug evidence: 3
+Repurposing-supported targets: 3
+Final integrated therapeutic candidates: 3
+
+FINAL CANDIDATES
+----------------------------------------------------------------------
+MMP1 | Final rank=1 | Score=0.8836734693877552 | Drugs=5 | Pathways=11
+PLAU | Final rank=2 | Score=0.7939647501156002 | Drugs=1 | Pathways=39
+LOXL2 | Final rank=3 | Score=0.7938425061867105 | Drugs=2 | Pathways=17
+
+QC RESULTS
+----------------------------------------------------------------------
+PASS     | Project 3 priority target count | 10
+PASS     | Targets with final ranking | 10
+PASS     | Targets with pathway evidence | 10
+PASS     | Targets with direct drug evidence | 3
+PASS     | Targets with pathway + direct drug evidence | 3
+PASS     | Repurposing-supported targets | 3
+PASS     | Duplicate target genes | 0
+PASS     | Drug evidence consistency | 0
+PASS     | Repurposing evidence consistency | 0
+PASS     | Expected final therapeutic candidates present | LOXL2, MMP1, PLAU
+
+SCIENTIFIC INTERPRETATION
+----------------------------------------------------------------------
+Project 3 identifies computationally prioritized therapeutic targets and drug-repurposing candidates. The analysis does not establish clinical efficacy or therapeutic effectiveness against OSCC.
+
+The strongest integrated candidates are MMP1, PLAU and LOXL2. These candidates have combined target, pathway and pharmacological/repurposing evidence within the computational framework used in Project 3.
+
+Targets without direct drug evidence remain biologically relevant but should not be described as established OSCC drug targets.

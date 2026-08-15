@@ -1,0 +1,11 @@
+check,value,status,interpretation
+Project 3 priority target count,10,PASS,Expected 10 priority targets.
+Targets with final ranking,10,PASS,Every priority target should have a final rank.
+Targets with pathway evidence,10,PASS,Pathway evidence should originate from Script 05A/05B.
+Targets with direct drug evidence,3,PASS,Current corrected ChEMBL analysis identifies three direct drug-supported targets.
+Targets with pathway + direct drug evidence,3,PASS,Expected current integrated count is three.
+Repurposing-supported targets,3,PASS,Expected current repurposing-supported count is three.
+Duplicate target genes,0,PASS,Each target should occur once in the master table.
+Drug evidence consistency,0,PASS,Targets marked drug-supported must have drug_count > 0.
+Repurposing evidence consistency,0,PASS,Repurposing evidence must have a positive repurposing score.
+Expected final therapeutic candidates present,"LOXL2, MMP1, PLAU",PASS,"Current expected candidates: MMP1, PLAU and LOXL2."

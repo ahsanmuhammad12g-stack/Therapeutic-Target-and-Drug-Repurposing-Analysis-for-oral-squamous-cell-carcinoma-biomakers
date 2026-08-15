@@ -1,0 +1,28 @@
+PROJECT 3 — GENE–DRUG / COMPOUND INTERACTION ANALYSIS
+======================================================================
+
+Database: ChEMBL
+Purpose: computational assessment of pharmacological associations.
+
+Targets analyzed: 10
+Targets with ChEMBL target records: 10
+Targets with approved drug associations: 6
+Targets with clinical candidate associations: 1
+Targets with any compound association: 6
+
+TOP THERAPEUTIC CANDIDATES
+----------------------------------------------------------------------
+1. MMP1 — score=1.000 — HIGH_THERAPEUTIC_EVIDENCE
+2. LAMC2 — score=0.869 — HIGH_THERAPEUTIC_EVIDENCE
+3. COL11A1 — score=0.860 — HIGH_THERAPEUTIC_EVIDENCE
+4. COL4A1 — score=0.836 — HIGH_THERAPEUTIC_EVIDENCE
+5. PLAU — score=0.820 — HIGH_THERAPEUTIC_EVIDENCE
+6. COL4A2 — score=0.794 — CLINICAL_EVIDENCE
+7. SERPINE1 — score=0.549 — TARGET_PRIORITY_WITHOUT_DRUG_EVIDENCE
+8. INHBA — score=0.526 — TARGET_PRIORITY_WITHOUT_DRUG_EVIDENCE
+9. LOXL2 — score=0.481 — TARGET_PRIORITY_WITHOUT_DRUG_EVIDENCE
+10. PLAUR — score=0.361 — LIMITED_THERAPEUTIC_EVIDENCE
+
+IMPORTANT INTERPRETATION
+----------------------------------------------------------------------
+Drug or compound association does not demonstrate efficacy against OSCC. These results represent computationally identified pharmacological evidence for further investigation.

@@ -1,0 +1,25 @@
+PROJECT 3 — FINAL THERAPEUTIC PRIORITIZATION
+======================================================================
+
+Targets analyzed: 10
+Drug-supported targets: 3
+Repurposing-supported targets: 3
+Final therapeutic candidates: 3
+High-priority targets: 1
+Pathway-supported targets: 6
+
+FINAL RANKING
+----------------------------------------------------------------------
+1. MMP1 | score=0.8837 | class=FINAL_THERAPEUTIC_CANDIDATE | pathways=11 | drugs=5
+2. PLAU | score=0.7940 | class=FINAL_THERAPEUTIC_CANDIDATE | pathways=39 | drugs=1
+3. LOXL2 | score=0.7938 | class=FINAL_THERAPEUTIC_CANDIDATE | pathways=17 | drugs=2
+4. SERPINE1 | score=0.6437 | class=HIGH_PRIORITY_TARGET | pathways=40 | drugs=0
+5. INHBA | score=0.5441 | class=PATHWAY_SUPPORTED_TARGET | pathways=13 | drugs=0
+6. COL4A1 | score=0.5414 | class=PATHWAY_SUPPORTED_TARGET | pathways=44 | drugs=0
+7. COL4A2 | score=0.5241 | class=PATHWAY_SUPPORTED_TARGET | pathways=49 | drugs=0
+8. COL11A1 | score=0.5233 | class=PATHWAY_SUPPORTED_TARGET | pathways=30 | drugs=0
+9. LAMC2 | score=0.4922 | class=PATHWAY_SUPPORTED_TARGET | pathways=21 | drugs=0
+10. PLAUR | score=0.4685 | class=PATHWAY_SUPPORTED_TARGET | pathways=28 | drugs=0
+
+Scientific interpretation:
+Targets and drugs are computationally prioritized candidates. These results do not establish clinical efficacy against OSCC.

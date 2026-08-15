@@ -1,0 +1,201 @@
+PROJECT 3 — FINAL THERAPEUTIC TARGET PRIORITIZATION
+====================================================
+
+Research title:
+
+Therapeutic Target Prioritization and Drug Repurposing Analysis
+of Validated OSCC Biomarkers
+
+
+PROJECT STATUS
+--------------
+
+COMPLETE
+
+Script 07 final quality-control package passed.
+
+
+FINAL ANALYSIS
+
+Targets analyzed: 10
+
+Final therapeutic candidates: 3
+
+Direct drug-supported targets:
+3
+
+Repurposing-supported targets:
+3
+
+Pathway-supported targets:
+10
+
+
+FINAL THERAPEUTIC CANDIDATES
+----------------------------
+
+1. MMP1
+2. PLAU
+3. LOXL2
+
+
+FINAL PROJECT 3 RANKING
+-----------------------
+
+1. MMP1 — 0.883673 — FINAL_THERAPEUTIC_CANDIDATE
+2. PLAU — 0.793965 — FINAL_THERAPEUTIC_CANDIDATE
+3. LOXL2 — 0.793843 — FINAL_THERAPEUTIC_CANDIDATE
+4. SERPINE1 — 0.643750 — HIGH_PRIORITY_TARGET
+5. INHBA — 0.544103 — PATHWAY_SUPPORTED_TARGET
+6. COL4A1 — 0.541388 — PATHWAY_SUPPORTED_TARGET
+7. COL4A2 — 0.524122 — PATHWAY_SUPPORTED_TARGET
+8. COL11A1 — 0.523296 — PATHWAY_SUPPORTED_TARGET
+9. LAMC2 — 0.492226 — PATHWAY_SUPPORTED_TARGET
+10. PLAUR — 0.468503 — PATHWAY_SUPPORTED_TARGET
+
+EVIDENCE WORKFLOW
+-----------------
+
+Project 2 validated biomarkers
+        |
+        v
+Therapeutic target assessment
+        |
+        v
+Target tractability / druggability
+        |
+        v
+ChEMBL target identity verification
+        |
+        v
+Corrected gene-target/drug interaction analysis
+        |
+        v
+Pharmacological evidence assessment
+        |
+        v
+Drug repurposing assessment
+        |
+        v
+Target-pathway annotation
+        |
+        v
+Pathway-target-drug integration
+        |
+        v
+Final therapeutic prioritization
+        |
+        v
+Final quality control and evidence traceability
+
+
+SCIENTIFIC INTERPRETATION
+-------------------------
+
+The final computational prioritization identifies MMP1, PLAU,
+and LOXL2 as the strongest therapeutic/drug-repurposing candidates
+within the analyzed target panel.
+
+These candidates are supported by multiple independent evidence
+layers including target priority, tractability, pathway association,
+and direct pharmacological evidence.
+
+MMP1 has the highest final integrated evidence score.
+
+PLAU and LOXL2 form the next tier of final therapeutic candidates.
+
+SERPINE1 is a high-priority biological target but does not currently
+have sufficient direct drug evidence to enter the final therapeutic
+candidate class.
+
+The remaining targets are pathway-supported targets and remain
+potentially interesting for future experimental investigation.
+
+
+IMPORTANT SCIENTIFIC LIMITATION
+--------------------------------
+
+The computational results do NOT demonstrate that any candidate is
+an effective treatment for oral squamous cell carcinoma.
+
+Drug-target interaction does not establish therapeutic efficacy in OSCC.
+
+Pathway association does not establish therapeutic efficacy.
+
+The analysis does not establish:
+
+- clinical efficacy
+- patient benefit
+- safety
+- toxicity
+- optimal dose
+- pharmacokinetics
+- pharmacodynamics
+- tumor response
+- resistance profile
+
+
+Therefore, MMP1, PLAU, and LOXL2 should be described as:
+
+"computationally prioritized therapeutic/drug-repurposing candidates"
+
+
+and not as:
+
+"proven OSCC drugs"
+
+
+RECOMMENDED VALIDATION
+----------------------
+
+The final candidates should be evaluated through appropriate:
+
+1. Molecular validation
+2. Target-expression validation
+3. Functional perturbation experiments
+4. Drug-response experiments
+5. Dose-response analysis
+6. Mechanistic studies
+7. Preclinical models
+8. Clinical validation where appropriate
+
+
+FINAL AUDIT STATUS
+------------------
+
+Script 07 verified:
+
+- 10 priority targets
+- 10 final rankings
+- 10 pathway-supported targets
+- 3 direct drug-supported targets
+- 3 pathway + drug targets
+- 3 repurposing-supported targets
+- 3 final therapeutic candidates
+- 0 duplicate target genes
+- consistent drug evidence
+- consistent repurposing evidence
+
+
+FINAL CONCLUSION
+----------------
+
+Project 3 computational analysis is complete.
+
+The final therapeutic candidate hierarchy is:
+
+MMP1 > PLAU ≈ LOXL2 > SERPINE1 > INHBA > COL4A1 >
+COL4A2 > COL11A1 > LAMC2 > PLAUR
+
+Primary candidates:
+
+MMP1
+PLAU
+LOXL2
+
+Secondary high-priority target:
+
+SERPINE1
+
+All conclusions remain computational hypotheses requiring
+experimental and clinical validation.

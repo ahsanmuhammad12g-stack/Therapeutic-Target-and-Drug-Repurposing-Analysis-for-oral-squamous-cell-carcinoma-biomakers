@@ -1,0 +1,9 @@
+gene_symbol,chembl_target_id,chembl_target_name,mapping_confidence,molecule_chembl_id,mechanism_of_action,action_type
+MMP1,CHEMBL332,Interstitial collagenase,HIGH,CHEMBL1200699,Matrix metalloproteinase-1 inhibitor,INHIBITOR
+MMP1,CHEMBL332,Interstitial collagenase,HIGH,CHEMBL3989740,Matrix metalloproteinase-1 inhibitor,INHIBITOR
+MMP1,CHEMBL332,Interstitial collagenase,HIGH,CHEMBL2364574,Matrix metalloproteinase-1 inhibitor,INHIBITOR
+MMP1,CHEMBL332,Interstitial collagenase,HIGH,CHEMBL279785,Matrix metalloproteinase-1 inhibitor,INHIBITOR
+MMP1,CHEMBL332,Interstitial collagenase,HIGH,CHEMBL76222,Matrix metalloproteinase-1 inhibitor,INHIBITOR
+LOXL2,CHEMBL3714029,Lysyl oxidase homolog 2,HIGH,CHEMBL2109667,Lysyl oxidase homolog 2 inhibitor,INHIBITOR
+LOXL2,CHEMBL3714029,Lysyl oxidase homolog 2,HIGH,CHEMBL4116649,Lysyl oxidase homolog 2 inhibitor,INHIBITOR
+PLAU,CHEMBL3286,Urokinase-type plasminogen activator,HIGH,CHEMBL1201420,Urokinase-type plasminogen activator exogenous protein,EXOGENOUS PROTEIN

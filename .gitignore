@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Secrets / local configuration
+.env
+*.env
+
+# API/transient raw dumps
+*raw_responses*
+*api_responses*
+
+# Local absolute-path exports
+*.local.csv

@@ -1,0 +1,14 @@
+gene_symbol,ensembl_id,chembl_target_id,chembl_target_name,chembl_molecule_id,molecule_name,max_phase,mechanism_of_action,action_type,molecule_type,first_approval,oral,parenteral,topical
+MMP1,ENSG00000196611,CHEMBL332,Interstitial collagenase,CHEMBL1200699,DOXYCYCLINE,4.0,Matrix metalloproteinase-1 inhibitor,INHIBITOR,Small molecule,1967.0,True,False,False
+MMP1,ENSG00000196611,CHEMBL332,Interstitial collagenase,CHEMBL3989740,DOXYCYCLINE HYCLATE,4.0,Matrix metalloproteinase-1 inhibitor,INHIBITOR,Small molecule,1967.0,True,True,False
+MMP1,ENSG00000196611,CHEMBL332,Interstitial collagenase,CHEMBL2364574,DOXYCYCLINE CALCIUM,4.0,Matrix metalloproteinase-1 inhibitor,INHIBITOR,Small molecule,1974.0,True,False,False
+MMP1,ENSG00000196611,CHEMBL332,Interstitial collagenase,CHEMBL279785,MARIMASTAT,3.0,Matrix metalloproteinase-1 inhibitor,INHIBITOR,Small molecule,,False,False,False
+MMP1,ENSG00000196611,CHEMBL332,Interstitial collagenase,CHEMBL76222,REBIMASTAT,2.0,Matrix metalloproteinase-1 inhibitor,INHIBITOR,Small molecule,,False,False,False
+PLAU,ENSG00000122861,CHEMBL3286,Urokinase-type plasminogen activator,CHEMBL1201420,UROKINASE,4.0,Urokinase-type plasminogen activator exogenous protein,EXOGENOUS PROTEIN,Enzyme,1982.0,False,True,False
+LAMC2,ENSG00000058085,CHEMBL2364187,Laminin,CHEMBL2095222,OCRIPLASMIN,4.0,Laminin hydrolytic enzyme,HYDROLYTIC ENZYME,Protein,2010.0,False,True,False
+COL11A1,ENSG00000060718,CHEMBL2364188,Collagen,CHEMBL2108709,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Enzyme,2010.0,False,True,False
+COL11A1,ENSG00000060718,CHEMBL2364188,Collagen,CHEMBL2095222,OCRIPLASMIN,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Protein,2010.0,False,True,False
+COL4A1,ENSG00000187498,CHEMBL2364188,Collagen,CHEMBL2108709,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Enzyme,2010.0,False,True,False
+COL4A1,ENSG00000187498,CHEMBL2364188,Collagen,CHEMBL2095222,OCRIPLASMIN,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Protein,2010.0,False,True,False
+COL4A2,ENSG00000134871,CHEMBL2364188,Collagen,CHEMBL2108709,COLLAGENASE CLOSTRIDIUM HISTOLYTICUM,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Enzyme,2010.0,False,True,False
+COL4A2,ENSG00000134871,CHEMBL2364188,Collagen,CHEMBL2095222,OCRIPLASMIN,4.0,Collagen hydrolytic enzyme,HYDROLYTIC ENZYME,Protein,2010.0,False,True,False

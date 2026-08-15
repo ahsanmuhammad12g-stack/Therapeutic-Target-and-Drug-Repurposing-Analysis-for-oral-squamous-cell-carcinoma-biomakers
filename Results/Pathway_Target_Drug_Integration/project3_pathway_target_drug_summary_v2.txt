@@ -1,0 +1,39 @@
+PROJECT 3 — PATHWAY–TARGET–DRUG INTEGRATION
+======================================================================
+
+METHOD
+----------------------------------------------------------------------
+Project 3 priority targets were integrated with gene-level pathway annotations derived from g:Profiler and matched against the pathways identified in Project 2. Drug and pharmacological evidence were then incorporated from the corrected ChEMBL-based Project 3 analysis.
+
+IMPORTANT INTERPRETATION
+----------------------------------------------------------------------
+The analysis identifies computationally prioritized therapeutic targets and drug/compound candidates. It does not establish clinical efficacy or demonstrate that any candidate is effective for OSCC.
+
+SUMMARY
+----------------------------------------------------------------------
+Targets analyzed: 10
+Targets with pathway evidence: 10
+Targets with direct drug evidence: 3
+Targets with both pathway and drug evidence: 3
+Repurposing candidates: 3
+
+FINAL PRIORITIZATION
+----------------------------------------------------------------------
+1. MMP1 | score=0.9615 | pathways=11 | drugs=5 | TARGET_PATHWAY_DRUG_REPURPOSING
+2. LOXL2 | score=0.8942 | pathways=17 | drugs=2 | TARGET_PATHWAY_DRUG_REPURPOSING
+3. PLAU | score=0.8679 | pathways=39 | drugs=1 | TARGET_PATHWAY_DRUG_REPURPOSING
+4. SERPINE1 | score=0.6042 | pathways=40 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+5. INHBA | score=0.5676 | pathways=13 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+6. LAMC2 | score=0.5410 | pathways=21 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+7. COL11A1 | score=0.5407 | pathways=30 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+8. COL4A1 | score=0.5298 | pathways=44 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+9. COL4A2 | score=0.5028 | pathways=49 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+10. PLAUR | score=0.4738 | pathways=28 | drugs=0 | TARGET_PATHWAY_SUPPORTED
+
+OUTPUT FILES
+----------------------------------------------------------------------
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_target_pathway_summary.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_integration_v2.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_shortlist_v2.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_integration_v2.png
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_summary_v2.txt

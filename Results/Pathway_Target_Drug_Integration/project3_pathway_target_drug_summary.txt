@@ -1,0 +1,30 @@
+PROJECT 3 — PATHWAY–TARGET–DRUG INTEGRATION
+===========================================================================
+
+PURPOSE
+---------------------------------------------------------------------------
+This analysis integrates validated Project 2 biomarkers, Project 3 therapeutic target prioritization, Project 2 functional enrichment, and corrected ChEMBL pharmacological evidence.
+
+Pathway relationships are reported only when a target gene could be matched to gene-level enrichment information. No pathway relationship was inferred solely from the biological plausibility of a target.
+
+RESULTS
+---------------------------------------------------------------------------
+Priority targets analyzed: 10
+Targets with gene-level pathway matches: 0
+Targets with direct drug evidence: 3
+Targets with both pathway and drug evidence: 0
+
+INTEGRATED CANDIDATES
+---------------------------------------------------------------------------
+No target had both direct gene-level pathway and direct drug evidence in the available datasets.
+
+SCIENTIFIC LIMITATION
+---------------------------------------------------------------------------
+Drug-target association does not establish therapeutic efficacy in OSCC. Similarly, pathway enrichment does not demonstrate that modulation of a pathway will produce a therapeutic response. The integrated results therefore represent computational prioritization for subsequent investigation.
+
+OUTPUT FILES
+---------------------------------------------------------------------------
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_integration.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_shortlist.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_integration.png
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Pathway_Target_Drug_Integration\project3_pathway_target_drug_summary.txt

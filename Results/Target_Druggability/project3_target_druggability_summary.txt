@@ -1,0 +1,23 @@
+PROJECT 3 — TARGET DRUGGABILITY AND TRACTABILITY
+=================================================================
+
+This analysis evaluates target tractability using Open Targets annotations.
+
+Tractability is not equivalent to drug efficacy, clinical benefit, or OSCC-specific therapeutic activity.
+
+Targets assessed: 10
+Targets resolved: 10
+Small-molecule tractability flags: 6
+Antibody tractability flags: 10
+
+Top targets:
+1. MMP1 — SMALL_MOLECULE_TRACTABLE — score=1.000
+2. SERPINE1 — SMALL_MOLECULE_TRACTABLE — score=0.941
+3. INHBA — SMALL_MOLECULE_TRACTABLE — score=0.914
+4. LOXL2 — SMALL_MOLECULE_TRACTABLE — score=0.861
+5. PLAU — SMALL_MOLECULE_TRACTABLE — score=0.790
+6. LAMC2 — ANTIBODY_TRACTABLE — score=0.787
+7. COL11A1 — ANTIBODY_TRACTABLE — score=0.776
+8. COL4A1 — ANTIBODY_TRACTABLE — score=0.749
+9. PLAUR — SMALL_MOLECULE_TRACTABLE — score=0.721
+10. COL4A2 — ANTIBODY_TRACTABLE — score=0.700

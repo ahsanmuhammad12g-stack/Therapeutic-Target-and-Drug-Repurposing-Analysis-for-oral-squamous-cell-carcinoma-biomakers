@@ -1,0 +1,41 @@
+PROJECT 3 — DRUG REPURPOSING AND PHARMACOLOGICAL EVIDENCE ASSESSMENT
+===========================================================================
+
+INPUT
+---------------------------------------------------------------------------
+Corrected ChEMBL target/drug interaction results from Project 3 Script 03B were used.
+
+SUMMARY
+---------------------------------------------------------------------------
+Total prioritized targets: 10
+Targets with direct pharmacological evidence: 3
+Targets without identified drug mechanisms: 3
+Targets requiring gene-specific mapping: 4
+Repurposing candidates identified: 3
+
+IMPORTANT SCIENTIFIC INTERPRETATION
+---------------------------------------------------------------------------
+The identification of an existing pharmacological association does not demonstrate efficacy against oral squamous cell carcinoma. Candidates are therefore reported as computationally prioritized repurposing opportunities requiring further experimental or clinical evaluation.
+
+REPURPOSING CANDIDATES
+---------------------------------------------------------------------------
+MMP1 | drug_count=5 | score=1.000
+LOXL2 | drug_count=2 | score=0.760
+PLAU | drug_count=1 | score=0.680
+
+TARGETS WITHOUT DIRECT DRUG EVIDENCE
+---------------------------------------------------------------------------
+LAMC2 | GENE_SPECIFIC_MAPPING_REQUIRED
+COL11A1 | GENE_SPECIFIC_MAPPING_REQUIRED
+COL4A1 | GENE_SPECIFIC_MAPPING_REQUIRED
+COL4A2 | GENE_SPECIFIC_MAPPING_REQUIRED
+SERPINE1 | NO_CURRENT_DRUG_ASSOCIATION_IDENTIFIED
+INHBA | NO_CURRENT_DRUG_ASSOCIATION_IDENTIFIED
+PLAUR | NO_CURRENT_DRUG_ASSOCIATION_IDENTIFIED
+
+OUTPUT FILES
+---------------------------------------------------------------------------
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Drug_Repurposing\project3_drug_evidence_assessment.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Drug_Repurposing\project3_repurposing_candidates.csv
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Drug_Repurposing\project3_drug_evidence.png
+C:\Users\Asif Computer\Documents\Bioinformatics projects\Project 3\Results\Drug_Repurposing\project3_drug_evidence_summary.txt

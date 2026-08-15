@@ -1,0 +1,89 @@
+source,term_id,term_name,p_value,intersection_size,term_size
+REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,2.648937125661804e-07,5,60
+GO:CC,GO:0031012,extracellular matrix,2.7093624578091435e-07,6,339
+GO:CC,GO:0030312,external encapsulating structure,2.757601492667279e-07,6,340
+REAC,REAC:R-HSA-1474244,Extracellular matrix organization,2.916992200536723e-07,7,298
+REAC,REAC:R-HSA-1474290,Collagen formation,1.9912019572227433e-06,5,89
+GO:CC,GO:0140139,solid phase of basement membrane,4.964496191918336e-06,3,17
+GO:CC,GO:0005576,extracellular region,7.383472326577551e-06,10,4249
+GO:CC,GO:0005604,basement membrane,7.859795857406612e-06,4,97
+REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,1.9618852027788246e-05,5,140
+GO:CC,GO:0098644,complex of collagen trimers,2.954973194663675e-05,3,30
+REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.053327554832279e-05,4,59
+REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,4.09974524079087e-05,3,13
+REAC,REAC:R-HSA-1442490,Collagen degradation,5.646306860932944e-05,4,64
+GO:BP,GO:0010755,regulation of plasminogen activation,6.151242625499443e-05,3,17
+GO:BP,GO:0051917,regulation of fibrinolysis,6.151242625499443e-05,3,17
+REAC,REAC:R-HSA-2214320,Anchoring fibril formation,6.51612480121101e-05,3,15
+REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.00011669408212438222,3,18
+GO:BP,GO:0030198,extracellular matrix organization,0.00017954782966757797,5,307
+GO:BP,GO:0043062,extracellular structure organization,0.0001824740068778204,5,308
+GO:BP,GO:0045229,external encapsulating structure organization,0.0001854379690660359,5,309
+GO:MF,GO:0005201,extracellular matrix structural constituent,0.00019218678263183703,4,169
+GO:MF,GO:0030020,extracellular matrix structural constituent conferring tensile strength,0.0002305340802984646,3,44
+GO:BP,GO:0031639,plasminogen activation,0.0002346649271301572,3,26
+GO:BP,GO:0042730,fibrinolysis,0.0002639319133408019,3,27
+GO:CC,GO:0005587,collagen type IV trimer,0.0003039647021035427,2,6
+GO:CC,GO:0097180,serine protease inhibitor complex,0.0003039647021035427,2,6
+GO:CC,GO:0140154,chicken-wire-like collagen network,0.0003039647021035427,2,6
+GO:CC,GO:0097179,protease inhibitor complex,0.0005671276021420709,2,8
+GO:CC,GO:0098645,complex of network-forming collagens,0.0005671276021420709,2,8
+GO:CC,GO:0140143,collagenous component of basement membrane,0.0005671276021420709,2,8
+GO:CC,GO:0098642,network-forming collagen trimer,0.0005671276021420709,2,8
+REAC,REAC:R-HSA-3000157,Laminin interactions,0.0005773067814969174,3,30
+GO:BP,GO:0038195,urokinase plasminogen activator signaling pathway,0.0007136673933236404,2,3
+GO:CC,GO:0005615,extracellular space,0.000805820288257637,8,3252
+GO:CC,GO:0005581,collagen trimer,0.0009304555091026197,3,93
+GO:CC,GO:0005788,endoplasmic reticulum lumen,0.0009495482782087192,4,322
+GO:CC,GO:1904090,peptidase inhibitor complex,0.0011131962329456444,2,11
+GO:BP,GO:0031638,zymogen activation,0.0012746460597053,3,45
+GO:BP,GO:2000097,regulation of smooth muscle cell-matrix adhesion,0.0014269717688903168,2,4
+GO:BP,GO:0030195,negative regulation of blood coagulation,0.0017584054946166768,3,50
+GO:BP,GO:0035987,endodermal cell differentiation,0.0018678375999262873,3,51
+GO:BP,GO:1900047,negative regulation of hemostasis,0.0018678375999262873,3,51
+REAC,REAC:R-HSA-8948216,Collagen chain trimerization,0.00187071322707844,3,44
+GO:BP,GO:0050819,negative regulation of coagulation,0.002223050048866502,3,54
+GO:BP,GO:0070613,regulation of protein processing,0.0024831503044167604,3,56
+GO:CC,GO:0098637,protein complex involved in cell-matrix adhesion,0.0027486567331280526,2,17
+GO:BP,GO:1903317,regulation of protein maturation,0.0030623462139542953,3,60
+GO:BP,GO:0001706,endoderm formation,0.0030623462139542953,3,60
+GO:CC,GO:1905370,serine-type endopeptidase complex,0.003091494326877469,2,18
+GO:BP,GO:0061302,smooth muscle cell-matrix adhesion,0.0035656150150681237,2,6
+GO:CC,GO:1905286,serine-type peptidase complex,0.003837262179771464,2,20
+GO:BP,GO:0051241,negative regulation of multicellular organismal process,0.0039852373127389415,6,1091
+WP,WP:WP558,Complement and coagulation cascades,0.004181693362075257,3,58
+KEGG,KEGG:04610,Complement and coagulation cascades,0.004255775696752462,3,86
+WP,WP:WP3896,Dengue 2 interactions with complement and coagulation cascades,0.004403105399800696,3,59
+GO:BP,GO:0030193,regulation of blood coagulation,0.004475891745396735,3,68
+KEGG,KEGG:04512,ECM-receptor interaction,0.004715173595350426,3,89
+GO:BP,GO:1900046,regulation of hemostasis,0.004886412945043818,3,70
+GO:BP,GO:0010757,negative regulation of plasminogen activation,0.00499059141307838,2,7
+GO:BP,GO:0072359,circulatory system development,0.005017069455278189,6,1135
+GO:BP,GO:0061045,negative regulation of wound healing,0.005100710770476015,3,71
+KEGG,KEGG:05222,Small cell lung cancer,0.00537670234268103,3,93
+GO:BP,GO:0050818,regulation of coagulation,0.00626595454448832,3,76
+GO:BP,GO:0048646,anatomical structure formation involved in morphogenesis,0.006605961986622413,6,1190
+REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,0.006692883018559917,3,67
+KEGG,KEGG:04933,AGE-RAGE signaling pathway in diabetic complications,0.006876317499298228,3,101
+KEGG,KEGG:05146,Amoebiasis,0.007081011201407926,3,102
+KEGG,KEGG:04974,Protein digestion and absorption,0.007289653348553902,3,103
+GO:BP,GO:0009888,tissue development,0.008011460618047334,7,2014
+GO:CC,GO:0071944,cell periphery,0.009472883237890929,9,6263
+GO:BP,GO:0007492,endoderm development,0.009751554985476887,3,88
+REAC,REAC:R-HSA-3000178,ECM proteoglycans,0.009779701602971225,3,76
+GO:BP,GO:1903035,negative regulation of response to wounding,0.011893739400389125,3,94
+KEGG,KEGG:04926,Relaxin signaling pathway,0.01454100064625897,3,130
+GO:BP,GO:0051918,negative regulation of fibrinolysis,0.015664779868621144,2,12
+WP,WP:WP4658,Small cell lung cancer,0.01835164294979528,3,95
+KEGG,KEGG:04518,Integrin signaling,0.02395961025457374,3,154
+WP,WP:WP615,Senescence and autophagy in cancer,0.0247072387474003,3,105
+GO:BP,GO:0001704,formation of primary germ layer,0.030032957132708316,3,128
+GO:BP,GO:0061041,regulation of wound healing,0.030740308589626043,3,129
+WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.03181190148310012,4,302
+GO:CC,GO:0098636,protein complex involved in cell adhesion,0.03308008160751586,2,58
+REAC,REAC:R-HSA-3000480,Scavenging by Class A Receptors,0.03375335096511736,2,19
+WP,WP:WP272,Blood clotting cascade,0.03553769238831319,2,22
+GO:BP,GO:0010955,negative regulation of protein processing,0.040513815836109066,2,19
+GO:BP,GO:1903318,negative regulation of protein maturation,0.0450039013389277,2,20
+GO:CC,GO:0043509,activin A complex,0.04992979870308664,1,1
+GO:CC,GO:0048180,activin complex,0.04992979870308664,1,1
